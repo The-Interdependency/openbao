@@ -1,11 +1,11 @@
 {
   "schema": "the-interdependency.stack-manifest",
   "version": "1.0.0",
-  "work_graph_sha256": "c93ef43f047435ca724362ce6cc90eea699bfe40831de7ba40a041acf6672bff",
+  "work_graph_sha256": "295dda14c4127e56cce66c0de89330e11b4f1f3d1e3d0ab553d15d762e8ac60d",
   "repositories": [
     {
       "repository": "The-Interdependency/skill-lib",
-      "commit": "c778d5c2c9bd2370a4e0e2a0120508377f5ad3eb",
+      "commit": "b3bcb5f51c19dd9f5e61a38a4d7cb72af178c9cc",
       "authority": "Canonical MSDMD reader and schema implementation",
       "relation": "exact consumed MSDMD reader and schema implementation"
     },
