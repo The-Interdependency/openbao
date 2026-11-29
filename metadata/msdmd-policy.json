@@ -1,6 +1,6 @@
 {
   "repository": "The-Interdependency/openbao",
-  "skill_lib_commit": "6bdbfe9c574e6b497f056ebd92655241fc56f681",
+  "skill_lib_commit": "b3bcb5f51c19dd9f5e61a38a4d7cb72af178c9cc",
   "required_sources": [
     "go.mod",
     "api/go.mod",
