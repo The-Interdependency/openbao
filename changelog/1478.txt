@@ -1,3 +1,0 @@
-```release-note:bug
-storage/postgresql: Skip table creation automatically on PostgreSQL replicas.
-```

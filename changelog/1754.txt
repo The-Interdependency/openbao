@@ -1,6 +1,0 @@
-```release-note:bug
-command: Fix `operator rotate-keys` not returning recovery keys when server is initialized with 0 `recovery_shares`.
-```
-```release-note:bug
-command: Fix `operator init` not allowing for 0 as `recovery_shares` value.
-```

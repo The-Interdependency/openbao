@@ -1,3 +1,0 @@
-```release-note:bug
-physical/raft: Wait for autopilot shutdown to avoid panic when racing to retrieve known servers.
-```

@@ -1,3 +1,0 @@
-```release-note:security
-core/identity: Fix root namespace privilege escalation via entity modification. HCSEC-2024-21 / CVE-2024-9180.
-```

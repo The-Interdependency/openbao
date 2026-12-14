@@ -1,3 +1,0 @@
-```release-note:improvement
-secrets/pki: Add `not_before` parameter to precisely define a certificate's "not before" field.
-```

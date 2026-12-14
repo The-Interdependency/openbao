@@ -1,3 +1,0 @@
-```release-note:improvement
-ui: Add `lang="en"` attribute to html tag.
-```

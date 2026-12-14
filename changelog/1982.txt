@@ -1,3 +1,0 @@
-```release-note:bug
-core/namespaces: Only report namespaces which the provided token has access to from `sys/internal/ui/namespaces`.
-```

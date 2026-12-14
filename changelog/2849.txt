@@ -1,3 +1,0 @@
-```release-note:deprecation
-storage/file: Deprecate file storage backend for removal in v2.7.0.
-```

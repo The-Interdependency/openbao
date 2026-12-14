@@ -1,3 +1,0 @@
-```release-note:bug
-identity: Fix nil panic when collecting metrics with unsafe_cross_namespace_identity=true.
-```

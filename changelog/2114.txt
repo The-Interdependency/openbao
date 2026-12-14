@@ -1,3 +1,0 @@
-```release-note:feature
-**Kubernetes Provider for JWT Auth**: Add new Kubernetes JWT provider that authenticates to the Kubernetes OIDC Discovery API using a pod's Service Account token.
-```

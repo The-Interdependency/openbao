@@ -1,9 +1,0 @@
-```release-note:bug
-secret/database: Fix bug that caused dynamic secret requests to fail with an "Internal Server Error" on standby nodes.
-```
-```release-note:bug
-secret/rabbitmq: Fix bug that caused dynamic secret requests to fail with an "Internal Server Error" on standby nodes.
-```
-```release-note:bug
-secret/openldap: Fix bug that caused dynamic secret requests to fail with an "Internal Server Error" on standby nodes.
-```

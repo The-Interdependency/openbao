@@ -1,3 +1,0 @@
-```release-note:bug
-core: Re-introduce Server Side Consistent Tokens (SSCTs) from upstream, defaulting to disabled.
-```

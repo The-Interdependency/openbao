@@ -1,3 +1,0 @@
-```release-note:bug
-packaging: Fix systemd service to refer to /etc/openbao/env for environment variables.
-```

@@ -1,3 +1,0 @@
-```release-note:bug
-raft: Propagate peer join/remove/promote/demote and autopilot read/update requests to active node.
-```

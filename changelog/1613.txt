@@ -1,3 +1,0 @@
-```release-note:bug
-core/policies: Fix bug with missing existing policies in namespaces during failover, startup.
-```

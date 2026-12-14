@@ -1,3 +1,0 @@
-```release-note:bug
-core/namespaces: Gracefully skip partially-created namespaces during unseal instead of panicking.
-```

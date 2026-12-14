@@ -1,3 +1,0 @@
-```release-note:improvement
-audit: Modify the hashWalker to handle nested structs without panicing.
-```

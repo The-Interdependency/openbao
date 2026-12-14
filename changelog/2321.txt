@@ -1,3 +1,0 @@
-```release-note:bug
-core/identity: Fix corrupt data being stored when referencing `member_group_ids` across namespaces (requires `unsafe_cross_namespace_identity=true`).
-```

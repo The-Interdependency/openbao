@@ -1,3 +1,0 @@
-```release-note:bug
-helper/profiles: Changed the checked object in nested `eval_*` blocks used to find mismatch between map and direct types.
-```

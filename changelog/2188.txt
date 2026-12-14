@@ -1,3 +1,0 @@
-```release-note:bug
-core/namespaces: Improve recovery from partial deletion of namespaces, preventing server startup failure.
-```

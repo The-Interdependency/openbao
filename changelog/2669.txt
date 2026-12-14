@@ -1,3 +1,0 @@
-```release-note:bug
-identity/oidc: Fix OIDC named key rotation silently skipping in non-root namespaces due to double namespace prefix in storage path lookup.
-```

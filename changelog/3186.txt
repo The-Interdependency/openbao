@@ -1,3 +1,0 @@
-```release-note:bug
-sys: Fix `/sys/plugins/catalog` and `/sys/plugins/catalog/<type>` not returning versioned plugins.
-```

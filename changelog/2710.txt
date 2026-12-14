@@ -1,3 +1,0 @@
-```release-note:security
-auth/jwt: Prompt for confirmation during direct callback mode to authorize OpenBao token issuance. CVE-2026-33757.
-```

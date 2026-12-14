@@ -1,3 +1,0 @@
-```release-note:bug
-raft: Return correct raft leader id from read replica nodes when using `bao operator raft list-peers`.
-```

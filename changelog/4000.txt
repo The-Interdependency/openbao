@@ -1,3 +1,0 @@
-```release-note:improvement
-command/plugin: Add `bao plugin prune` command to remove unused OCI plugin downloads from disk.
-```

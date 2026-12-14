@@ -1,3 +1,0 @@
-```release-note:bug
-sys/plugin: Fix plugin reload returning success for non-existent plugin.
-```

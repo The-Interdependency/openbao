@@ -1,3 +1,0 @@
-```release-note:bug
-core/namespaces: Fix namespace deletion failing after upgrading to v2.7.x from an earlier version.
-```

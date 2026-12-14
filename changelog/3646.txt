@@ -1,3 +1,0 @@
-```release-note:change
-command/server: All connections to TCP listeners with HAProxy proxy protocol enabled must now include the proxy protocol header.
-```

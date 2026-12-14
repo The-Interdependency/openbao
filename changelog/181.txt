@@ -1,3 +1,0 @@
-```release-note:improvement
-sdk/helper/shamir: Move Shamir's code into public SDK namespace to encourage external reuse.
-```

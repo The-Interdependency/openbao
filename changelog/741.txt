@@ -1,3 +1,0 @@
-```release-note:feature
-**Non-Voting Raft Nodes**: Added support for nodes to join the Raft cluster as non-voters, allowing support for disaster recovery.
-```

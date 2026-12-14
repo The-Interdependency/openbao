@@ -1,3 +1,0 @@
-```release-note:improvement
-command/server: Allow reading `-config` from stdin with `-`.
-```

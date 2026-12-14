@@ -1,3 +1,0 @@
-```release-note:change
-core/seal: Removal of deprecated migration path of an old pre-Vault v1.0 (encrypted) recovery config location.
-```

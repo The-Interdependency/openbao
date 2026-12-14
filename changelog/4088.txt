@@ -1,3 +1,0 @@
-```release-note:change
-packaging: Update the default server config included in Linux packages to use the `pebbledb` backend instead of the removed `file` backend.
-```

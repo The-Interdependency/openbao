@@ -1,3 +1,0 @@
-```release-note:improvement
-api: Add `ClientCertBytes` and `ClientKeyBytes` as possible in-memory cert contents in `TLSConfig`.
-```

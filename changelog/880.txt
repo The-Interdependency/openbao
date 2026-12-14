@@ -1,3 +1,0 @@
-```release-note:feature
-**Multi-Issuer Support in SSH**: Support multiple certificate issuers in SSH secret engine mounts, enabling safer rotation of SSH CA key material
-```

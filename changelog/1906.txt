@@ -1,3 +1,0 @@
-```release-note:improvement
-core/leases: Lease lookup will now include `path`, `namespace_path` and `revoke_error`.
-```

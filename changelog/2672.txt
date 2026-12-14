@@ -1,3 +1,0 @@
-```release-note:bug
-core/metrics: Fix count of leases/tokens/kv-secrets/entities metric not being emitted.
-```

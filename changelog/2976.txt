@@ -1,3 +1,0 @@
-```release-note:bug
-raft: Forward bootstrap challenge/answer requests to active node, fixing raft join failures via load balancer.
-```

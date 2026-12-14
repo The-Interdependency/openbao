@@ -1,3 +1,0 @@
-```release-note:improvement
-ui: Remove deprecated uses of reopenClass.
-```

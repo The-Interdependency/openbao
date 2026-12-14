@@ -1,2 +1,0 @@
-```release-note:bug
-Fixed broken documentation link on UI's unsupported database plugin render.

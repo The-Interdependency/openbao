@@ -1,3 +1,0 @@
-```release-note:bug
-physical/raft: Fix ListPage calls when `after=.` resulting in an empty list.
-```

@@ -1,3 +1,0 @@
-```release-note:feature
-**Common Expression Language (CEL) Support in PKI**: CEL allows role authors to create flexible, dynamic certificate policies with complex, custom validation support and arbitrary control over the final certificate object.
-```

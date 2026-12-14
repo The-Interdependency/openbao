@@ -1,3 +1,0 @@
-```release-note:change
-core/audit: Removed `jsonx` as a output format option for audit mounts.
-```

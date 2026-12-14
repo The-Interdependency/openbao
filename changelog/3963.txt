@@ -1,3 +1,0 @@
-```release-note:change
-secrets/kv: Delete, undelete and destroy operations update the `updated_time` timestamp of the version metadata.
-```

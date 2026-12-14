@@ -1,3 +1,0 @@
-```release-note:change
-core/mounts: Remove support for mounts enabled via `type=plugin plugin_name=...` before Vault v1.0.
-```

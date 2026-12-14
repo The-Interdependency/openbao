@@ -1,3 +1,0 @@
-```release-note:improvement
-cli: Add new subcommand "bao operator validate-config" to validate a configuration file syntax.
-```

@@ -1,3 +1,0 @@
-```release-note:security
-auth/jwt: Prevent XSS via `error_description` parameter in `callback_mode=direct` auth methods. CVE-2026-33758.
-```

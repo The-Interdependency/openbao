@@ -1,3 +1,0 @@
-```release-note:bug
-docker: Fix configuration of bao cluster and redirect address on separate interfaces when using environment variables.
-```

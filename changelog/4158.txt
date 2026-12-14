@@ -1,3 +1,0 @@
-```release-note:bug
-core: Fix sudo-capable tokens failing sudo checks on their final use.
-```

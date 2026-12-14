@@ -1,3 +1,0 @@
-```release-note:improvement
-storage/postgresql: Support retrying database connection on startup to gracefully handle service ordering issues.
-```

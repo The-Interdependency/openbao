@@ -1,3 +1,0 @@
-```release-note:bug
-openapi: Add missing support for reporting PATCH support on endpoints.
-```

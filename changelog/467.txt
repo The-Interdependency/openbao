@@ -1,3 +1,0 @@
-```release-note:feature
-**PostgreSQL Storage Backend**: Reintroduce PostgreSQL database for OpenBao storage, implementing paginated list support. This feature is currently in **preview** and breaking changes may occur.
-```

@@ -1,3 +1,0 @@
-```release-note:improvement
-core/seal-status: Endpoint now always returns the barrier seal type, explicitly adds recovery seal type.
-```
